@@ -12,10 +12,8 @@ The model carries its own character dictionary.
 
 ## Use with the open pipeline
 
-This model is used by the open Armenian OCR pipeline:
-
-- Code & CLI: https://github.com/calfa-co/hye-open-ocr
-- Web app: https://huggingface.co/spaces/calfa-ai/armenian-ocr
+This model is used by the open Armenian OCR pipeline (code, CLI and web app):
+https://github.com/calfa-co/hye-open-ocr
 
 ## Use directly with PaddleOCR
 

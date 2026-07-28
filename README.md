@@ -1,31 +1,25 @@
-# hye-paddle
+# paddle-calfa-tiny — open Armenian OCR model (PaddleOCR)
 
-Open PaddleOCR text-recognition model for printed Armenian (Classical, Western
-and Eastern), trained by Calfa. Part of the open Armenian OCR release.
+`paddle-calfa-tiny` is an open text-recognition model for **Classical, Western
+and Eastern Armenian**, trained by [Calfa](https://calfa.fr). It is a
+**PP-OCRv6-tiny** recognition model in PaddleOCR inference format
+(`inference.json`, `inference.pdiparams`, `inference.yml` under `inference/`).
+The model carries its own character dictionary.
 
-## Model
+- **Model**: `paddle-calfa-tiny` (PP-OCRv6-tiny)
+- **Version**: v1.0.0
+- **License**: CC BY-NC 4.0
 
-- Architecture: `PP-OCRv6_tiny_rec`, fine-tuned on synthetic Armenian data.
-- Format: PaddleOCR inference model (`inference.json`, `inference.pdiparams`,
-  `inference.yml`) under `inference/`.
-- The model carries its own character dictionary; no language flag is required.
+## Use with the open pipeline
 
-## Usage
+This model is used by the open Armenian OCR pipeline:
 
-The pipeline downloads this model automatically on first use (cached locally);
-just select the Paddle recognizer:
+- Code & CLI: https://github.com/calfa-co/hye-open-ocr
+- Web app: https://huggingface.co/spaces/calfa-ai/armenian-ocr
 
-```bash
-hyocr page.png --recognizer paddle
-```
+## Use directly with PaddleOCR
 
-To use a local copy instead of the automatic download, point
-`ARMENIAN_OCR_PADDLE_REC_DIR` at the `inference/` directory:
-
-```bash
-export ARMENIAN_OCR_PADDLE_REC_DIR=/path/to/hye-paddle/inference
-```
-
-## License
-
-CC BY-NC 4.0.
+The `inference/` directory is a standard PaddleOCR text-recognition inference
+model. To run it directly with PaddleOCR (as a custom `rec` model), follow the
+official documentation:
+[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR).

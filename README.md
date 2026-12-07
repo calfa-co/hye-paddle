@@ -11,8 +11,15 @@ PaddleOCR inference format (`inference.json`, `inference.pdiparams`,
 | `paddle-calfa-tiny` | PP-OCRv6-tiny | `tiny/inference/` | v1.0.0 |
 | `paddle-calfa-small` | PP-OCRv6-small (more accurate, slower) | `small/inference/` | v1.1.0 |
 
-- **Version**: v1.1.0
+- **Version**: v1.1.1
 - **License**: CC BY-NC 4.0
+
+Both models are tested with Paddle 3.2.2, 3.3.1 and 3.4.0. v1.1.1
+re-exports `paddle-calfa-small` with Paddle 3.2.2, with the same weights:
+its v1.1.0 export, made with Paddle 3.3, loads in neither Paddle 3.2 nor
+3.4. On x86, PaddleOCR's text detection fails with Paddle 3.3 and 3.4 when
+oneDNN is on (PaddlePaddle/Paddle#77340): use Paddle 3.2.2, or turn oneDNN
+off.
 
 ## Use with the open pipeline
 

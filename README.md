@@ -2,7 +2,7 @@
 
 [![ACoPPer leaderboard, December 2026: paddle-calfa-small 1st, paddle-calfa-tiny 3rd](https://img.shields.io/badge/ACoPPer-%231_small_%C2%B7_%233_tiny-ffd21e?style=flat-square&logo=huggingface "ACoPPer leaderboard, December 2026")](https://huggingface.co/spaces/RLALT/ACoPPer-Leaderboard)
 [![ACoPDoc leaderboard, December 2026: paddle-calfa-small 1st, paddle-calfa-tiny 3rd](https://img.shields.io/badge/ACoPDoc-%231_small_%C2%B7_%233_tiny-ffd21e?style=flat-square&logo=huggingface "ACoPDoc leaderboard, December 2026")](https://huggingface.co/spaces/RLALT/ACoPDoc-Leaderboard)
-![On GPU, prefer paddle-calfa-small](https://img.shields.io/badge/GPU-prefer_small-d73a49?style=flat-square "On GPU, prefer paddle-calfa-small")
+![paddle-calfa-small: a GPU is recommended](https://img.shields.io/badge/small-GPU_recommended-d73a49?style=flat-square "paddle-calfa-small: a GPU is recommended")
 
 `paddle-calfa-tiny` and `paddle-calfa-small` are open text-recognition models
 for **Classical, Western and Eastern Armenian**, trained by
